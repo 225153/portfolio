@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Full Stack & Cross-Platform Developer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animation Library (AOS) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Omar kharrat</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1 data-aos="fade-up">Hi, I'm a <span class="highlight">Full Stack Developer</span></h1>
+            <h2 data-aos="fade-up" data-aos-delay="200">Specializing in Cross-Platform & API Integration</h2>
+            <p data-aos="fade-up" data-aos-delay="400">Building rigorous web applications and mobile experiences with Angular, Capacitor, and Node.js.</p>
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="600">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>I am a passionate developer with a strong focus on creating seamless cross-platform experiences. My expertise lies in bridging the gap between web and mobile using technologies like <strong>Angular</strong> and <strong>Capacitor</strong>.</p>
+                    <p>I pride myself on building robust <strong>APIs</strong> and backend systems. Recently, I developed a temperature reading mobile application that integrates with complex third-party APIs like WeatherAPI, demonstrating my ability to handle real-time data efficiently.</p>
+                </div>
+                <div class="about-stats" data-aos="fade-left">
+                    <div class="stat-item">
+                        <h3>3+</h3>
+                        <p>Github Repos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Full Stack</h3>
+                        <p>Web & Mobile</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card" data-aos="flip-left">
+                    <i class="fab fa-angular"></i>
+                    <h3>Angular</h3>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="100">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Capacitor</h3>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="200">
+                    <i class="fab fa-node-js"></i>
+                    <h3>Node.js</h3>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="300">
+                    <i class="fas fa-database"></i>
+                    <h3>MongoDB</h3>
+                </div>
+                <!-- Skill Card 5 -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="400">
+                    <i class="fas fa-cloud"></i>
+                    <h3>API Integration</h3>
+                </div>
+                <!-- Skill Card 6 -->
+                <div class="skill-card" data-aos="flip-left" data-aos-delay="500">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1: Weather API -->
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-info">
+                        <h3>Weather & Temperature App</h3>
+                        <p>A cross-platform mobile application built with Angular and Capacitor. utilized WeatherAPI to fetch and display real-time temperature data with a responsive UI.</p>
+                        <div class="tags">
+                            <span>Angular</span>
+                            <span>Capacitor</span>
+                            <span>WeatherAPI</span>
+                        </div>
+                        <!-- Provide links if available, otherwise just described -->
+                    </div>
+                </div>
+
+                <!-- Project 2: Fullstack Contact Manager -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-info">
+                        <h3>Fullstack Contact Manager</h3>
+                        <p>A complete solution for managing contacts. Features authentication, CRUD operations, and secure data storage.</p>
+                        <div class="tags">
+                            <span>Full Stack</span>
+                            <span>Node.js</span>
+                            <span>Database</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/225153/fullstack-contact-manager" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Node Mongo -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-info">
+                        <h3>Node Mongo Backend</h3>
+                        <p>A robust backend implementation integrating Node.js with MongoDB to handle data persistence and server-side logic effectively.</p>
+                        <div class="tags">
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Backend</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/225153/node-mongo" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Simple CRUD App -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="project-info">
+                        <h3>Simple CRUD App</h3>
+                        <p>A full-stack application demonstrating the core Create, Read, Update, and Delete operations with a clean architecture.</p>
+                        <div class="tags">
+                            <span>CRUD</span>
+                            <span>JavaScript</span>
+                            <span>API</span>
+                        </div>
+                        <div class="links">
+                            <a href="https://github.com/225153/simple-crud-full-stack-app" target="_blank"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-content">
+                <p data-aos="fade-up">I'm currently available for freelance work or full-time opportunities. If you have a project that needs some creative touch, let's talk.</p>
+                <div class="social-links" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://www.facebook.com/omar.kharrat.33/" target="_blank" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/21699703535" target="_blank" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://github.com/225153" target="_blank" class="social-icon github"><i class="fab fa-github"></i></a>
+                    <a href="mailto:omarkharrat.ps@gmail.com" class="social-icon email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Omar. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
